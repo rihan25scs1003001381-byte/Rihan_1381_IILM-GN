@@ -19,11 +19,6 @@ A desktop application that uses state-of-the-art NLP models to intelligently sum
 - 🔒 **Non-blocking UI** — summarization runs in a background thread
 
 ---
-
-## 🖼️ Screenshot
-
-> The app features a clean file picker, a live progress log, and a formatted summary panel.
-
 ---
 
 ## 🚀 Getting Started
